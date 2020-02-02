@@ -18,7 +18,7 @@ def disconnect():
 Template is an important function of the framework : It is used to include a template file (html)
 The function go to take the file in "templates" directory.
 
-It need the filename, and he can take some arguments to format the file
+It needs the filename, and he can take some arguments to format the file
 
 ```python
 @site.path("/profile/{var}")
