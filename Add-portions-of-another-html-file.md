@@ -1,4 +1,4 @@
-If you have a lot of repetitive code in all (or many) of your pages, you can create a html file just for that, and include in the other files.
+If you have a lot of repetitive code in all (or many) of your pages, you can create an html file just for that, and include in the other files.
 Use "&&&filename&&&"
 
 index.html :
