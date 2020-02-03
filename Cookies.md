@@ -1,4 +1,4 @@
-⚠️ The cookies is not secure ! Don't stock a value directly if you would the user can't change !
+### ⚠️ The cookies is not secure ! Don't stock a value directly if you would the user can't change !
 
 You can stock infos in user's cookies.
 To add/modify a cookie, use user.set_cookie(nameofcookie,value).
