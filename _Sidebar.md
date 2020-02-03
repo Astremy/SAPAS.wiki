@@ -6,3 +6,4 @@
 - [Templating Project](https://github.com/Astremy/PWSH/wiki/Templating-Project)
 - [Include CSS](https://github.com/Astremy/PWSH/wiki/Include-css)
 - [Add Portions Of Another HTML File](https://github.com/Astremy/PWSH/wiki/Add-portions-of-another-html-file)
+- [Customize A Web Page](https://github.com/Astremy/PWSH/wiki/Customize-a-web-page)
