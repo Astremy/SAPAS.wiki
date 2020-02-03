@@ -1,0 +1,27 @@
+⚠️ The cookies is not secure ! Don't stock a value directly if you would the user can't change !
+
+You can stock infos in user's cookies.
+To add/modify a cookie, use user.set_cookie(nameofcookie,value).
+
+User's cookies is in the dict "user.cookies"
+
+To delete a cookie, user user.delete_cookie(name)
+
+```python
+@site.path("/add_cookie")
+def add_cookie(user):
+	user.set_cookie("username","Astremy")
+	return redirect("/cookie")
+
+@site.path("/cookie")
+def cookie(user):
+	if "username" in user.cookies:
+		return f"Hello {user.cookies['username']} !"
+	return "Bip Bip !"
+
+@site.path("/delete_cookie")
+def delete_cookie(user):
+	user.delete_cookie("username")
+	return redirect("/cookie")
+```
+
