@@ -3,8 +3,12 @@ The template format the page with your arguments.
 
 ```python
 @site.path("/profile_of_astremy")
-def index():
+def profile_of_astremy():
 	return template("profile.html",name="Astremy")
+
+@site.path("/profile_of_anyone")
+def profile_of_anyone():
+	return template("profile.html",name="Anyone")
 ```
 
 ```html
