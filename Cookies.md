@@ -1,9 +1,10 @@
-### ⚠️ The cookies is not secure ! Don't stock a value directly if you would the user can't change !
+### ⚠️
+The cookies are not secure ! Don't stock a value directly if you would the user can't change !
 
-You can stock infos in user's cookies.
+You can stock infos in the user's cookies.
 To add/modify a cookie, use user.set_cookie(nameofcookie,value).
 
-User's cookies is in the dict "user.cookies"
+The user's cookies is in the dict "user.cookies"
 
 To delete a cookie, user user.delete_cookie(name)
 
