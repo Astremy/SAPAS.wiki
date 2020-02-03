@@ -8,4 +8,4 @@
 - [Add Portions Of Another HTML File](https://github.com/Astremy/PWSH/wiki/Add-portions-of-another-html-file)
 - [Customize A Web Page](https://github.com/Astremy/PWSH/wiki/Customize-a-web-page)
 - [Check Method](https://github.com/Astremy/PWSH/wiki/Check-method)
-- [Use Forms](https://github.com/Astremy/PWSH/wiki/Use-Form)
+- [Use Forms](https://github.com/Astremy/PWSH/wiki/Use-Forms)
