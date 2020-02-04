@@ -1,4 +1,4 @@
-PWSH is a simple framework to do back-end.
+SAPAS is a simple framework to do back-end.
 
 To create your first page, make this :
 
