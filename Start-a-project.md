@@ -3,7 +3,7 @@ SAPAS is a simple framework to do back-end.
 To create your first page, make this :
 
 ```python
-from PWSH import *
+from SAPAS import *
 #Import PWSH
 site = Server("0.0.0.0",80)
 #Init the server at the localhost path
