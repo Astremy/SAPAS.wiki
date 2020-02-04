@@ -11,3 +11,4 @@
 - [Use Forms](https://github.com/Astremy/PWSH/wiki/Use-Forms)
 - [Use Cookies](https://github.com/Astremy/PWSH/wiki/Use-Cookies)
 - [Special Paths](https://github.com/Astremy/PWSH/wiki/Special-Paths)
+- [Variables In Paths](https://github.com/Astremy/PWSH/wiki/Variables-in-Paths)
