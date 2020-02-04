@@ -9,3 +9,5 @@
 - [Customize A Web Page](https://github.com/Astremy/PWSH/wiki/Customize-a-web-page)
 - [Check Method](https://github.com/Astremy/PWSH/wiki/Check-method)
 - [Use Forms](https://github.com/Astremy/PWSH/wiki/Use-Forms)
+- [Use Cookies](https://github.com/Astremy/PWSH/wiki/Use-Cookies)
+
