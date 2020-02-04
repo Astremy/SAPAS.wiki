@@ -27,7 +27,7 @@ def delete_cookie(user):
 
 To not check if the user has the cookie, you can use the decorateur need_cookies()
 
-```
+```python
 @site.path("/cookie")
 @need_cookies("username")
 def cookie(user):
