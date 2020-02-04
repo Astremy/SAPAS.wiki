@@ -4,7 +4,7 @@ To create your first page, make this :
 
 ```python
 from SAPAS import *
-#Import PWSH
+#Import SAPAS
 site = Server("0.0.0.0",80)
 #Init the server at the localhost path
 
