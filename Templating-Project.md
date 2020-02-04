@@ -18,7 +18,7 @@ After that, you can use "template" function to return the file.
 ```
 
 ```python
-from PWSH import *
+from SAPAS import *
 site = Server("0.0.0.0",80)
 
 @site.path("/")
