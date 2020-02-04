@@ -25,3 +25,11 @@ def delete_cookie(user):
 	return redirect("/cookie")
 ```
 
+To not check if the user has the cookie, you can use the decorateur need_cookies()
+
+```
+@site.path("/cookie")
+@need_cookies("username")
+def cookie(user):
+	return f"Hello {user.cookies['username']} !"
+```
