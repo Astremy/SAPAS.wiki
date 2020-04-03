@@ -5,6 +5,6 @@ To access to a value, just index it.
 @site.path("/connect")
 def connect(user):
 	if "username" in user.request.form:
-		return f"Hello {user.request.form['username']}"* 
+		return f"Hello {user.request.form['username']}"
 ```
 
