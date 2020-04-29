@@ -11,7 +11,7 @@ To delete a cookie, user user.delete_cookie(name)
 @site.path("/add_cookie")
 def add_cookie(user):
 	user.set_cookie("username","Astremy")
-	return redirect("/cookie")
+	return redirect(user,"/cookie")
 
 @site.path("/cookie")
 def cookie(user):
@@ -22,7 +22,7 @@ def cookie(user):
 @site.path("/delete_cookie")
 def delete_cookie(user):
 	user.delete_cookie("username")
-	return redirect("/cookie")
+	return redirect(user,"/cookie")
 ```
 
 To not check if the user has the cookie, you can use the decorateur need_cookies()
